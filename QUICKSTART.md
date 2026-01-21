@@ -1,4 +1,4 @@
-# Quick Start Guide
+git # Quick Start Guide
 
 Get the Patient Management System running in 5 minutes.
 
