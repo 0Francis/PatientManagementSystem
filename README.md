@@ -2,7 +2,7 @@
 
 A production-ready patient management system built with Django, HTML, and CSS. This system enables healthcare providers to register patients, record vitals with automatic BMI calculation, conduct conditional health assessments, and manage patient records efficiently.
 
-## 🎯 Overview
+## Overview
 
 This is a complete healthcare management solution that:
 
@@ -13,7 +13,7 @@ This is a complete healthcare management solution that:
 - **Displays patient listings** with BMI status indicators and date-based filtering
 - **Persists all data** via Django ORM with PostgreSQL
 
-## ✨ Key Features
+## Key Features
 
 ### Patient Registration
 - Unique patient ID validation (prevents duplicates)
@@ -41,7 +41,7 @@ This is a complete healthcare management solution that:
 - Quick access to add new visits
 - Age calculation from date of birth
 
-## 🛠 Technology Stack
+## Technology Stack
 
 ### Backend
 - **Python 3.11+**
@@ -57,13 +57,13 @@ This is a complete healthcare management solution that:
 - **Django Templates** - Server-side rendering
 - **No JavaScript** - Pure HTML forms with POST/GET requests
 
-## 📋 Prerequisites
+## Prerequisites
 
 - Python 3.11 or higher
 - PostgreSQL 14+
 - Git
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone Repository
 
@@ -115,7 +115,7 @@ python manage.py runserver
 
 Access at: **http://localhost:8000/**
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 PatientManagementSystem/
@@ -146,7 +146,7 @@ PatientManagementSystem/
 └── README.md
 ```
 
-## 🌐 Application Routes
+## Application Routes
 
 ### HTML Pages
 - `/` - Redirects to patient listing
@@ -162,7 +162,7 @@ PatientManagementSystem/
 - `/api/assessments/` - Assessment API
 - `/admin/` - Django admin interface
 
-## 🎨 Design Features
+## Design Features
 
 ### Pure HTML/CSS Implementation
 - **No JavaScript** - All functionality via HTML forms
@@ -186,7 +186,7 @@ PatientManagementSystem/
 - Empty state messages
 - Professional medical theme
 
-## 🔒 Data Validation
+## Data Validation
 
 ### Backend Validation
 - Model-level constraints (unique patient IDs, date ranges)
@@ -200,7 +200,7 @@ PatientManagementSystem/
 - Min/max constraints on numeric fields
 - Pattern matching where applicable
 
-## 📊 Database Schema
+## Database Schema
 
 ### Patient Model
 - `patient_id` (unique, indexed)
@@ -243,7 +243,7 @@ Access admin panel at `http://localhost:8000/admin/` with superuser credentials.
 - **Views**: Edit `backend/patients/template_views.py`
 - **Models**: Edit `backend/patients/models.py` (requires migrations)
 
-## 🚀 Deployment
+## Deployment
 
 ### Production Checklist
 - Set `DEBUG=False` in `.env`
@@ -262,7 +262,7 @@ python manage.py collectstatic
 
 Serve via Nginx or CDN in production.
 
-## 🌟 How It Works Without JavaScript
+## How It Works Without JavaScript
 
 ### Form Submissions
 1. Browser sends POST request to Django view
@@ -286,7 +286,7 @@ Serve via Nginx or CDN in production.
 - Form redirects after successful submission
 - Browser back button works naturally
 
-## 📝 Configuration
+## Configuration
 
 ### Environment Variables (.env)
 
@@ -302,7 +302,7 @@ ALLOWED_HOSTS=localhost,127.0.0.1
 CORS_ALLOWED_ORIGINS=http://localhost:3000
 ```
 
-## 🤝 Contributing
+## Contributing
 
 This is a technical assessment project demonstrating HTML/CSS frontend with Django backend.
 
